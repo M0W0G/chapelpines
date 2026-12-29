@@ -9,7 +9,7 @@ const geistMono = Geist_Mono({ subsets: ["latin"], variable: "--font-mono" });
 export const metadata: Metadata = {
   title: "Chapel Pines Studio LLC",
   description:
-    "Dedicated, fully branded software for scholarship and educational programs, with hosting, maintenance, support, and ongoing improvements.",
+    "Custom software for scholarship and educational programs, plus View, an async interview platform.",
 };
 
 export default function RootLayout({

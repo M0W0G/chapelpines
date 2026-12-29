@@ -131,7 +131,41 @@
 
 .site-shell > :not(.ambient-background) {
   position: relative;
-  z-index: 1;
+}
+
+.view-lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgb(22 40 32 / 80%);
+}
+
+.view-lightbox:target {
+  display: flex;
+}
+
+.view-lightbox-frame {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  width: min(92vw, 1100px);
+  max-height: 90vh;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #c5c9bf;
+  background: #162820;
+}
+
+.view-lightbox-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 90vh;
+  object-fit: contain;
 }
 
 .technical-grid-section {
