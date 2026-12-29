@@ -52,7 +52,7 @@ export function ViewProduct() {
               branded instance.
             </p>
             <div className="mt-8">
-            <p className="font-mono text-3xl font-semibold tracking-[-0.04em] text-[#162820]">
+            <p className="mt-1 font-mono text-[0.68rem] uppercase tracking-[0.16em] text-[#687066]">
                 Serving
               </p>
               <p className="font-mono text-3xl font-semibold tracking-[-0.04em] text-[#162820]">
